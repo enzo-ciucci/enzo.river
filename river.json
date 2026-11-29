@@ -1,18 +1,8 @@
 {
-  "updated": "2026-11-29T01:21:49+00:00",
+  "updated": "2026-11-29T07:23:32+00:00",
   "team": {
     "id": "16",
     "name": "River Plate"
   },
-  "matches": [
-    {
-      "kickoff": "2026-11-28T22:00:00-03:00",
-      "kickoff_confirmed": true,
-      "status": "First Half",
-      "home": "Instituto (Córdoba)",
-      "away": "River Plate",
-      "river_is_home": false,
-      "competition": "Liga Profesional"
-    }
-  ]
+  "matches": []
 }
