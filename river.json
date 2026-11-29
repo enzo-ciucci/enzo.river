@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T19:00:19+00:00",
+  "updated": "2026-11-29T01:21:49+00:00",
   "team": {
     "id": "16",
     "name": "River Plate"
@@ -8,7 +8,7 @@
     {
       "kickoff": "2026-11-28T22:00:00-03:00",
       "kickoff_confirmed": true,
-      "status": "Scheduled",
+      "status": "First Half",
       "home": "Instituto (Córdoba)",
       "away": "River Plate",
       "river_is_home": false,
