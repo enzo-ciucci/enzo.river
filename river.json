@@ -1,18 +1,8 @@
 {
-  "updated": "2026-12-06T19:01:47+00:00",
+  "updated": "2026-12-07T01:26:10+00:00",
   "team": {
     "id": "16",
     "name": "River Plate"
   },
-  "matches": [
-    {
-      "kickoff": "2026-12-06T19:00:00-03:00",
-      "kickoff_confirmed": true,
-      "status": "Scheduled",
-      "home": "River Plate",
-      "away": "Independiente",
-      "river_is_home": true,
-      "competition": "Liga Profesional"
-    }
-  ]
+  "matches": []
 }
