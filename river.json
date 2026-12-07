@@ -1,8 +1,18 @@
 {
-  "updated": "2026-12-07T13:33:07+00:00",
+  "updated": "2026-12-07T19:33:38+00:00",
   "team": {
     "id": "16",
     "name": "River Plate"
   },
-  "matches": []
+  "matches": [
+    {
+      "kickoff": "2026-12-12T17:00:00-03:00",
+      "kickoff_confirmed": false,
+      "status": "Scheduled",
+      "home": "Rosario Central",
+      "away": "River Plate",
+      "river_is_home": false,
+      "competition": "Liga Profesional"
+    }
+  ]
 }
