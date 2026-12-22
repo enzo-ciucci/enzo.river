@@ -1,8 +1,54 @@
 {
-  "updated": "2026-12-22T13:57:21+00:00",
+  "updated": "2026-12-22T23:03:15+00:00",
   "team": {
     "id": "16",
     "name": "River Plate"
   },
-  "matches": []
+  "matches": [
+    {
+      "kickoff": "2027-01-20T17:00:00-03:00",
+      "kickoff_confirmed": false,
+      "status": "Scheduled",
+      "home": "River Plate",
+      "away": "Sol de America",
+      "river_is_home": true,
+      "competition": "Copa Argentina"
+    },
+    {
+      "kickoff": "2027-01-24T17:00:00-03:00",
+      "kickoff_confirmed": false,
+      "status": "Scheduled",
+      "home": "River Plate",
+      "away": "Gimnasia La Plata",
+      "river_is_home": true,
+      "competition": "Liga Profesional"
+    },
+    {
+      "kickoff": "2027-01-31T17:00:00-03:00",
+      "kickoff_confirmed": false,
+      "status": "Scheduled",
+      "home": "Belgrano (Córdoba)",
+      "away": "River Plate",
+      "river_is_home": false,
+      "competition": "Liga Profesional"
+    },
+    {
+      "kickoff": "2027-02-07T17:00:00-03:00",
+      "kickoff_confirmed": false,
+      "status": "Scheduled",
+      "home": "Huracán",
+      "away": "River Plate",
+      "river_is_home": false,
+      "competition": "Liga Profesional"
+    },
+    {
+      "kickoff": "2027-02-14T17:00:00-03:00",
+      "kickoff_confirmed": false,
+      "status": "Scheduled",
+      "home": "River Plate",
+      "away": "Deportivo Riestra",
+      "river_is_home": true,
+      "competition": "Liga Profesional"
+    }
+  ]
 }
