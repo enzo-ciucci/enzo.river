@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T23:03:15+00:00",
+  "updated": "2026-12-23T05:58:06+00:00",
   "team": {
     "id": "16",
     "name": "River Plate"
@@ -47,6 +47,15 @@
       "status": "Scheduled",
       "home": "River Plate",
       "away": "Deportivo Riestra",
+      "river_is_home": true,
+      "competition": "Liga Profesional"
+    },
+    {
+      "kickoff": "2027-02-21T17:00:00-03:00",
+      "kickoff_confirmed": false,
+      "status": "Scheduled",
+      "home": "River Plate",
+      "away": "Defensa y Justicia",
       "river_is_home": true,
       "competition": "Liga Profesional"
     }
